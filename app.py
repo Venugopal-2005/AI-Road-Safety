@@ -15,7 +15,7 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Dict, List, Optional
 
-import cv2
+
 import numpy as np
 import streamlit as st
 from PIL import Image
